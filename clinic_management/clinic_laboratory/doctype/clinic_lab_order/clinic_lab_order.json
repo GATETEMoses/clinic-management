@@ -1,0 +1,87 @@
+{
+ "doctype": "DocType",
+ "name": "Clinic Lab Order",
+ "module": "Clinic Laboratory",
+ "engine": "InnoDB",
+ "autoname": "format:LAB-{#####}",
+ "track_changes": 1,
+ "field_order": [
+  "patient",
+  "encounter",
+  "test_name",
+  "ordered_on",
+  "status",
+  "result",
+  "result_recorded_by",
+  "result_recorded_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "patient",
+   "label": "Patient",
+   "fieldtype": "Link",
+   "options": "Clinic Patient",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "encounter",
+   "label": "Encounter",
+   "fieldtype": "Link",
+   "options": "Clinic Encounter"
+  },
+  {
+   "fieldname": "test_name",
+   "label": "Test Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "ordered_on",
+   "label": "Ordered On",
+   "fieldtype": "Date",
+   "default": "Today",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Ordered\nIn Progress\nCompleted\nCancelled",
+   "default": "Ordered",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "result",
+   "label": "Result",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "result_recorded_by",
+   "label": "Result Recorded By",
+   "fieldtype": "Link",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "result_recorded_at",
+   "label": "Result Recorded At",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ]
+}

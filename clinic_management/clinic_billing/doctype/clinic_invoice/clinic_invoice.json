@@ -1,0 +1,101 @@
+{
+ "doctype": "DocType",
+ "name": "Clinic Invoice",
+ "module": "Clinic Billing",
+ "engine": "InnoDB",
+ "autoname": "format:INV-{#####}",
+ "track_changes": 1,
+ "field_order": [
+  "patient",
+  "encounter",
+  "invoice_date",
+  "currency",
+  "items",
+  "total",
+  "paid_amount",
+  "outstanding_amount",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "patient",
+   "label": "Patient",
+   "fieldtype": "Link",
+   "options": "Clinic Patient",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "encounter",
+   "label": "Encounter",
+   "fieldtype": "Link",
+   "options": "Clinic Encounter"
+  },
+  {
+   "fieldname": "invoice_date",
+   "label": "Invoice Date",
+   "fieldtype": "Date",
+   "default": "Today",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "items",
+   "label": "Items",
+   "fieldtype": "Table",
+   "options": "Clinic Invoice Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total",
+   "label": "Invoice Total",
+   "fieldtype": "Currency",
+   "options": "currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "paid_amount",
+   "label": "Amount Received",
+   "fieldtype": "Currency",
+   "options": "currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "label": "Outstanding Amount",
+   "fieldtype": "Currency",
+   "options": "currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Unpaid\nPartly Paid\nPaid",
+   "default": "Unpaid",
+   "reqd": 1,
+   "in_list_view": 1,
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ]
+}

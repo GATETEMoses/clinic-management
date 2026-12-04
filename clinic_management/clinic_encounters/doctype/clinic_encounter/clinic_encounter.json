@@ -1,0 +1,85 @@
+{
+ "doctype": "DocType",
+ "name": "Clinic Encounter",
+ "module": "Clinic Encounters",
+ "engine": "InnoDB",
+ "autoname": "format:ENC-{#####}",
+ "track_changes": 1,
+ "field_order": [
+  "patient",
+  "appointment",
+  "practitioner",
+  "encounter_at",
+  "status",
+  "clinical_notes",
+  "assessment",
+  "plan"
+ ],
+ "fields": [
+  {
+   "fieldname": "patient",
+   "label": "Patient",
+   "fieldtype": "Link",
+   "options": "Clinic Patient",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "appointment",
+   "label": "Appointment",
+   "fieldtype": "Link",
+   "options": "Clinic Appointment",
+   "unique": 1
+  },
+  {
+   "fieldname": "practitioner",
+   "label": "Practitioner",
+   "fieldtype": "Link",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "encounter_at",
+   "label": "Encounter At",
+   "fieldtype": "Datetime",
+   "default": "Now",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nCompleted",
+   "default": "Open",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "clinical_notes",
+   "label": "Clinical Notes",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "assessment",
+   "label": "Assessment",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "plan",
+   "label": "Care Plan",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "doctype": "DocType",
+ "name": "Clinic Appointment",
+ "module": "Clinic Scheduling",
+ "engine": "InnoDB",
+ "autoname": "format:APT-{#####}",
+ "track_changes": 1,
+ "field_order": [
+  "patient",
+  "practitioner",
+  "starts_at",
+  "ends_at",
+  "status",
+  "reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "patient",
+   "label": "Patient",
+   "fieldtype": "Link",
+   "options": "Clinic Patient",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "practitioner",
+   "label": "Practitioner",
+   "fieldtype": "Link",
+   "options": "User",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "starts_at",
+   "label": "Starts At",
+   "fieldtype": "Datetime",
+   "default": "Now",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "ends_at",
+   "label": "Ends At",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Scheduled\nChecked In\nCompleted\nCancelled\nNo Show",
+   "default": "Scheduled",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason for Visit",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ]
+}

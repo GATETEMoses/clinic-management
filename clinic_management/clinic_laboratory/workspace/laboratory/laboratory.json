@@ -1,0 +1,24 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Laboratory",
+    "label":  "Laboratory",
+    "title":  "Laboratory",
+    "module":  "Clinic Laboratory",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  5,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lab Orders\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Lab Orders",
+                          "link_to":  "Clinic Lab Order",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}

@@ -1,0 +1,42 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Reporting",
+    "label":  "Reporting",
+    "title":  "Reporting",
+    "module":  "Clinic Reporting",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  7,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Appointment Schedule\",\"col\":3}},{\"id\":\"clinic-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Pharmacy Stock\",\"col\":3}},{\"id\":\"clinic-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Lab Order Status\",\"col\":3}},{\"id\":\"clinic-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Outstanding Invoices\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Clinic Appointment Schedule",
+                          "link_to":  "Clinic Appointment Schedule",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Appointment"
+                      },
+                      {
+                          "label":  "Clinic Pharmacy Stock",
+                          "link_to":  "Clinic Pharmacy Stock",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Pharmacy Item"
+                      },
+                      {
+                          "label":  "Clinic Lab Order Status",
+                          "link_to":  "Clinic Lab Order Status",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Lab Order"
+                      },
+                      {
+                          "label":  "Clinic Outstanding Invoices",
+                          "link_to":  "Clinic Outstanding Invoices",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Invoice"
+                      }
+                  ]
+}

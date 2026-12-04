@@ -1,0 +1,83 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Clinic Management",
+    "label":  "Clinic Management",
+    "title":  "Clinic Management",
+    "module":  "Clinic Management",
+    "public":  1,
+    "icon":  "healthcare",
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Patients\",\"col\":3}},{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Appointments\",\"col\":3}},{\"id\":\"clinic-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Encounters\",\"col\":3}},{\"id\":\"clinic-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pharmacy Items\",\"col\":3}},{\"id\":\"clinic-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Stock Movements\",\"col\":3}},{\"id\":\"clinic-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lab Orders\",\"col\":3}},{\"id\":\"clinic-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Invoices\",\"col\":3}},{\"id\":\"clinic-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Appointment Schedule\",\"col\":3}},{\"id\":\"clinic-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Pharmacy Stock\",\"col\":3}},{\"id\":\"clinic-9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Lab Order Status\",\"col\":3}},{\"id\":\"clinic-10\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Clinic Outstanding Invoices\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Patients",
+                          "link_to":  "Clinic Patient",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Appointments",
+                          "link_to":  "Clinic Appointment",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Encounters",
+                          "link_to":  "Clinic Encounter",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Pharmacy Items",
+                          "link_to":  "Clinic Pharmacy Item",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Stock Movements",
+                          "link_to":  "Clinic Stock Movement",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Lab Orders",
+                          "link_to":  "Clinic Lab Order",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Invoices",
+                          "link_to":  "Clinic Invoice",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Clinic Appointment Schedule",
+                          "link_to":  "Clinic Appointment Schedule",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Appointment"
+                      },
+                      {
+                          "label":  "Clinic Pharmacy Stock",
+                          "link_to":  "Clinic Pharmacy Stock",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Pharmacy Item"
+                      },
+                      {
+                          "label":  "Clinic Lab Order Status",
+                          "link_to":  "Clinic Lab Order Status",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Lab Order"
+                      },
+                      {
+                          "label":  "Clinic Outstanding Invoices",
+                          "link_to":  "Clinic Outstanding Invoices",
+                          "type":  "Report",
+                          "report_ref_doctype":  "Clinic Invoice"
+                      }
+                  ]
+}

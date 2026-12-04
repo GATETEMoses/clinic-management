@@ -1,1 +1,8 @@
 Clinic Management
+Clinic Registration
+Clinic Scheduling
+Clinic Encounters
+Clinic Pharmacy
+Clinic Laboratory
+Clinic Billing
+Clinic Reporting

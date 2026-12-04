@@ -1,0 +1,15 @@
+{
+ "doctype": "Report",
+ "name": "Clinic Pharmacy Stock",
+ "report_name": "Clinic Pharmacy Stock",
+ "ref_doctype": "Clinic Pharmacy Item",
+ "module": "Clinic Reporting",
+ "is_standard": "Yes",
+ "report_type": "Script Report",
+ "disabled": 0,
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
+}

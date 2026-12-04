@@ -1,0 +1,24 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Encounters",
+    "label":  "Encounters",
+    "title":  "Encounters",
+    "module":  "Clinic Encounters",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  3,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Encounters\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Encounters",
+                          "link_to":  "Clinic Encounter",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}

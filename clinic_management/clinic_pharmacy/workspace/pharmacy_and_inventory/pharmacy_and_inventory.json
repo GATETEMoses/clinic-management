@@ -1,0 +1,30 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Pharmacy and Inventory",
+    "label":  "Pharmacy and Inventory",
+    "title":  "Pharmacy and Inventory",
+    "module":  "Clinic Pharmacy",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  4,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pharmacy Items\",\"col\":3}},{\"id\":\"clinic-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Stock Movements\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Pharmacy Items",
+                          "link_to":  "Clinic Pharmacy Item",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      },
+                      {
+                          "label":  "Stock Movements",
+                          "link_to":  "Clinic Stock Movement",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}

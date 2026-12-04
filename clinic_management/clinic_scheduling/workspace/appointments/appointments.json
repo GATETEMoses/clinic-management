@@ -1,0 +1,24 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Appointments",
+    "label":  "Appointments",
+    "title":  "Appointments",
+    "module":  "Clinic Scheduling",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  2,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Appointments\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Appointments",
+                          "link_to":  "Clinic Appointment",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}

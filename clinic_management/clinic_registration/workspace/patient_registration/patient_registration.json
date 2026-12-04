@@ -1,0 +1,24 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Patient Registration",
+    "label":  "Patient Registration",
+    "title":  "Patient Registration",
+    "module":  "Clinic Registration",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  1,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Patients\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Patients",
+                          "link_to":  "Clinic Patient",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}

@@ -1,0 +1,24 @@
+{
+    "doctype":  "Workspace",
+    "name":  "Billing",
+    "label":  "Billing",
+    "title":  "Billing",
+    "module":  "Clinic Billing",
+    "parent_page":  "Clinic Management",
+    "public":  1,
+    "sequence_id":  6,
+    "roles":  [
+                  {
+                      "role":  "System Manager"
+                  }
+              ],
+    "content":  "[{\"id\":\"clinic-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Invoices\",\"col\":3}}]",
+    "shortcuts":  [
+                      {
+                          "label":  "Invoices",
+                          "link_to":  "Clinic Invoice",
+                          "type":  "DocType",
+                          "doc_view":  "List"
+                      }
+                  ]
+}
